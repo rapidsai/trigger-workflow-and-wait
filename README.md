@@ -1,3 +1,7 @@
+> [!CAUTION]
+> Use of this fork was discontinued in https://github.com/rapidsai/workflows/issues/118.
+> See that issue for details.
+
 # Trigger Workflow and Wait
 
 Github Action for trigger a workflow from another workflow. The action then waits for a response.
